@@ -1,0 +1,6 @@
+{
+  "name": "PROJECT INVENTION OS",
+  "description": "From Imagination to Innovation. A futuristic SaaS workspace for managing the end-to-end invention lifecycle from ideation and research to design, prototyping, and evolution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
